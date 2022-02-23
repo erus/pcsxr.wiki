@@ -1,0 +1,59 @@
+| Name | ID | Status | Note |
+| Blasto | SCES-01224 | Not working | Sound issues and stuttering FMVs |
+| Blood Omen: Legacy of Kain | SLUS-00027 | Not working | Freezes when saving game |
+| CART World Series | SCUS-94416 | Not working | Doesn't load main menu
+| Casper | SLES-00045 | Not working | Sound issues
+| Castlevania: Symphony of the Night | SLUS-00067 | Not working | Fonts not properly rendered
+| Colin McRae Rally 2.0 | SLES-02605 | Not working | Doesn't boot |
+| Crash Bash | SCES-02834 | Not working | Audio issues |
+| Crash Bash | SCUS-94570 | Working | |
+| Cross Tantei Monogatari 1: Zenpen | SLPM-86638 | Not working | Doesn't boot |
+| Darkstalkers 3 | SLES-01719 | Not working | It works with HLE BIOS; glitch with real BIOS on the right side of the screen
+| Darkstalkers 3 | SLUS-00745 | Not working | It works with HLE BIOS; glitch with real BIOS on the right side of the screen
+| Diablo | SLUS-00619 | Not working | Unresponsive controller buttons |
+| Digimon World | SLES-02914 | Not working | Audio issues |
+| Digimon World | SLUS-01032 | Not working | Audio issues |
+| Discworld II - Missing Presumed...! | SLES-00793 | Not working | Doesn't boot |
+| Final Fantasy Anthology: European Edition: Final Fantasy V | SCES-13840, SCES-13840-ANZ | Not working | Doesn't load from memory card
+| Final Fantasy Anthology: European Edition: Final Fantasy IV | SCES-03840, SCES-03840-ANZ | Not working | Doesn't load from memory card
+| Final Fantasy Anthology: Final Fantasy V | SLUS-00879 | Not working | Doesn't load from memory card
+| Final Fantasy Anthology: Final Fantasy V | SLUS-00879GH | Not working | Doesn't load from memory card
+| Final Fantasy Anthology: Final Fantasy VI | SLUS-00900 | Not working | Doesn't load from memory card
+| Final Fantasy Anthology: Final Fantasy VI | SLUS-00900GH | Not working | Doesn't load from memory card
+| Final Fantasy Origins | SLUS-01541 | Not working | Sound and FMV issues |
+| Final Fantasy VII | SCES-00867, SCES-10867, SCES-20867 | Working | |
+| Final Fantasy VIII | SLUS-00892, SLUS-00908, SLUS-00909, SLUS-00910 | Not working | Can't save game, hangs when battle starts |
+| Final Fantasy Tactics | SCUS-94221 | Not working | Corrupted saved games |
+| Front Mission 3 | SLUS-01011 | Not working | Doesn't boot |
+| Grand Theft Auto 2 | SLES-01404 | Not working | Crashes the emulator |
+| Hokuto no Ken: Seiki Matsukyu Seishi Densetsu | SLPS-02993 | Not working | Unresponsive controller buttons |
+| Lode Runner | SLUS-00557 | Working | |
+| Mega Man Legends | SLUS-00603, SLUS-00603GH | Not working | Freezes at loading screen |
+| Metal Gear Solid | SLES-01370, SLES-11370 | Not working | Doesn't boot |
+| Misadventures of Tron Bonne, The | SLUS-00896 | Not working | Doesn't boot |
+| Mortal Kombat Trilogy | SLUS-00330 | Not working | Doesn't boot |
+| Need for Speed: High Stakes | SLUS-00826 | Not working | Freezes at loading screen |
+| Need for Speed - Road Challenge | SLES-01788 | Not working | Doesn't boot |
+| N2O: Nitrous Oxide | SLUS-00637 | Working | |
+| Option: Tuning Car Battle Spec R | SLPS-02587 | Not working | Graphical issues |
+| Parasite Eve | SLUS-00662, SLUS-00668 | Not working | Corrupted saved games |
+| RayStorm | SLUS-00482 | Not working | Sound issues |
+| Resident Evil | SLES-00200 | Working | |
+| Resident Evil 2 | SLES-00975, SLES-10975 | Working | |
+| Ridge Racer | SCES-00001 | Working | |
+| Ridge Racer | SLPS-00001 | Not working | Doesn't boot |
+| Ridge Racer Type 4 | SLUS-00797 | Not working | Can't save game |
+| Ridge Racer Revolution | SLUS-00214 | Not working | Unresponsive controller buttons after starting race
+| Rockman X3 | SLPS-00283 | Not working | Doesn't boot |
+| Rollcage | SLUS-00800 | Working | |
+| SaGa Frontier | SCUS-94230 | Not working | Crashes when attempting to save game |
+| Street Fighter Alpha 3 | SLUS-00821 | Not working | Freezes at loading screen |
+| Suikoden II | SLUS-00958 | Not working | Memory cards not working |
+| Tekken | SCES-00005 | Working | |
+| Tempest X3 | SLES-00316 | Not working | Freezes at loading screen |
+| Tomba! | SCUS-94236 | Not working | Can't save game |
+| Tombi! | SCES-01330 | Not working | No background music |
+| Terry Pratchett's Discworld | SCES-00012 | Not working | Background music issues |
+| Vanark | SLUS-01035 | Not working | Sound issues |
+| X-Com: Enemy Unknown | SLES-00054 | Not working | Audio issues |
+| Zoop: America's Largest Killer of Time! | SLUS-00078 | Not working | Audio issues and crashes the emulator |
